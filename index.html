@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAAD Services</title>
+    <link rel="stylesheet" href="hh.css">
+</head>
+<body>
+
+    <header>
+        <h2>ZAAD SERVICES</h2>
+        <span>DEMO</span>
+    </header>
+
+    <main>
+        <div class="phone">
+            <div class="speaker"></div>
+
+            <div class="screen">
+
+                <h3>ZAAD SERVICES</h3>
+
+                <!-- DIAL SCREEN -->
+                <div id="dialScreen">
+                    <h4>Enter USSD Code</h4>
+
+                    <input
+                        type="text"
+                        id="ussdCode"
+                        placeholder="*888#"
+                    >
+
+                    <button id="callBtn">📞 CALL</button>
+                </div>
+
+                <!-- MAIN MENU -->
+                <div id="menuScreen" style="display:none">
+
+                    <div id="menu">
+                        <h4>-- ZAAD SERVICES --</h4>
+                        <p>1. Show Balance</p>
+                        <p>2. Send Money</p>
+                        <p>3. Withdraw Cash</p>
+                        <p>4. Pay Bill</p>
+                        <p>5. Show Transaction</p>
+                        <p>6. E-Voucher</p>
+                        <p>7. Account Management</p>
+                        <p>8. Dahabshiil Bank</p>
+                        <p>9. TAAJ</p>
+                        <p>00. EXIT</p>
+                    </div>
+
+                    <div class="bottom-area">
+                        <input
+                            type="text"
+                            id="choice"
+                            placeholder="Enter option"
+                        >
+
+                        <div class="buttons">
+                            <button id="cancel">Cancel</button>
+                            <button id="send">Send</button>
+                        </div>
+                    </div>
+
+                    <div id="message"></div>
+
+                </div>
+
+                <!-- INDIVIDUAL SERVICE PAGES -->
+                <div id="serviceScreen" style="display:none">
+
+                    <div id="serviceContent"></div>
+
+                    <button id="backToMenu">
+                        ← BACK TO MENU
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>ZAAD Mobile Money Services</p>
+        <p>Student Project 2026</p>
+    </footer>
+
+    <script src="dd.js"></script>
+
+</body>
+</html>
